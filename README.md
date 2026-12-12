@@ -1,6 +1,6 @@
-I'm Elliot, 18, from Canberra, building [Main Quest](https://mainquest.au) on my own, a tool where students write or choose what they're passionate about and get a map of careers that relate to it and a plan for getting into the one they want ([elliotferguson.me](https://elliotferguson.me)).
+I'm Elliot, 18, from Canberra, building [Main Quest](https://mainquest.au) on my own, a tool where students write or choose what they're passionate about and get a map of careers that relate to it, and a plan for getting into their favourite career | ([elliotferguson.me](https://elliotferguson.me)).
 
-Most of my recent work is in private repositories, so the contribution graph shows more than the public repos do.
+Most of my recent work is in private repositories, so the contribution heatmap shows more than the public repos do.
 
 **Timeline**
 
